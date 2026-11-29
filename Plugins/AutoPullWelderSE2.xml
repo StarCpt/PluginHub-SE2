@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
  <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-    <Id>7cf59d238f284cf65e37fd97851c920669bc820f</Id>
+    <Id>7519c614-141b-4236-a950-a11420c13e65</Id>
     <RepoId>rj270387-maker/AutoPullWelderSE2</RepoId>
     <FriendlyName>AutoPullWelder &amp; Blueprint Checker</FriendlyName>
     <Author>RJohn</Author>
@@ -10,5 +10,5 @@
         <Directory>.</Directory>
     </SourceDirectories>
     <Hidden>false</Hidden>
-    <Commit>e803ece056830189c5a264627e6673093e4bec0d</Commit>
+    <Commit>65326c94f4af22fbdb84634eb420627d1bca9aee</Commit>
 </PluginData>
