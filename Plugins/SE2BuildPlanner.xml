@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>0B36E748-C0F9-47C8-B6C3-95517E557661</Id>
+    <RepoId>FluffySUH/SE2BuildPlanner</RepoId>
+    <FriendlyName>SE2 Build Planner</FriendlyName>
+    <Author>FluffySUH</Author>
+    <Tooltip>Right-click unbuilt blocks, then craft, collect and store parts from anywhere on your conveyor network.</Tooltip>
+    <Description>Brings back the SE1 style build planner. Right-click unfinished or projected blocks to list their missing parts on the left of the screen; an area welder plans its whole area. Shift + right-click a conveyor block to craft what's missing, right-click it to collect the parts, and Alt + right-click it to store what you're carrying anywhere on the network. Ctrl + right-click plans a whole projection, Ctrl + Shift + right-click clears the plan, and Tab lets you remove single blocks. The plan is saved with the world. Single player only. Experimental: back up your world first. Made with AI assistance.</Description>
+    <Hidden>false</Hidden>
+    <Commit>4807c9a49e6fdb4c23114bc8666d5b15a9cc7bb0</Commit>
+</PluginData>
