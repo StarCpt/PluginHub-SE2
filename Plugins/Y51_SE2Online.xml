@@ -19,7 +19,7 @@
     <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
     <Description>Online multiplayer for Space Engineers 2: host your world, join friends over Steam or IP, or play on dedicated servers. Everyone in a session needs the same plugin version. Joining a server applies its custom rules to your game for that session.
 
-        Network use: checks se2-online.yellow51.dev for updates at start (optional). Listing a hosted session is opt-in and sends your SteamID64, session/world name and player counts to se2-online-sessions.yellow51.dev every 30 s. The server browser queries every listed address over Steam. Workshop mods a server needs are downloaded only after you agree (10 GiB cap by default); mods you have are updated to the server's version without asking.
+        Network use: checks se2.online for updates at start (optional). Listing a hosted session is opt-in and sends your SteamID64, session/world name and player counts to list.se2.online every 30 s. The server browser queries every listed address over Steam. Workshop mods a server needs are downloaded only after you agree (10 GiB cap by default); mods you have are updated to the server's version without asking.
 
         On your PC: on Windows, a low-level keyboard hook runs while you are online or setting a key. A patch removes the crash handler SE2's AI library (VRage.KytheraV2.Native.dll) installs.
 
@@ -43,6 +43,6 @@
     <Hidden>false</Hidden>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>59be0081891e6aace35b934f38b05ed12f2ebf36</Commit>
+    <Commit>f014bc27a3401f2252497be2d947536dd4a5463c</Commit>
 
 </PluginData>
