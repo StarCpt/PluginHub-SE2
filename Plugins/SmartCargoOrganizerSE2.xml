@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>rj270387-maker/SmartCargoOrganizerSE2</Id>
+  <FriendlyName>Smart Cargo Organizer (Search &amp; Sort)</FriendlyName>
+  <Author>RJohnDev</Author>
+  <Tooltip>Global grid cargo search overlay, quick +10/All item retrieval, and one-click smart container sorting (EN/RU).</Tooltip>
+  <Description>Adds an in-game Cargo Search &amp; Auto-Sort overlay (F8 / F7) for Space Engineers 2. Search all connected containers, pull items directly into your inventory (+10 / All), and organize ores, ingots, components, and tools using simple container names or tags.</Description>
+  <Commit>451963a5f0c42852e0025765bf20a52b3ec59600</Commit>
+</PluginData>
