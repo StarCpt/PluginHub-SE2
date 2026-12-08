@@ -5,12 +5,12 @@
   <RepoId>Farvane/FNS-Studio-Lighting</RepoId>
   <FriendlyName>[FNS] GRIDWORX - Studio Lighting</FriendlyName>
   <Author>Farvane Naval Systems</Author>
-  <Tooltip>Neutral CAD-like lighting for the FNS Design Range.</Tooltip>
-  <Description>Applies a toggleable, local-client studio profile while the FNS Design Range skybox is active. Reduces directional lighting, adds neutral ambient fill, disables harsh directional shadows and bloom, and keeps exposure stable for inspecting spacecraft geometry and hull colors.</Description>
+  <Tooltip>Neutral CAD-like studio lighting with adjustable presets, in any world.</Tooltip>
+  <Description>Applies toggleable, local-client studio lighting in any world for inspecting spacecraft geometry and hull colors. The default profile reduces directional lighting, adds neutral ambient fill, disables harsh directional shadows and bloom, and keeps exposure stable. Sliders adjust key light, fill, exposure, shadows, bloom, key-light direction and a plain backdrop; built-in and saved presets switch between setups.</Description>
   <SourceDirectories>
     <Directory>ClientPlugin</Directory>
   </SourceDirectories>
   <Runtimes>CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
-  <Commit>b772b5f340951812a11d41a89386e57cd4e4dbca</Commit>
+  <Commit>019bd44b3f831e1ec78a8c73896afb7268a233c4</Commit>
 </PluginData>
