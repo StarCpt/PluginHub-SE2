@@ -12,5 +12,5 @@
   </SourceDirectories>
   <Runtimes>CoreCLR</Runtimes>
   <Platforms>Windows</Platforms>
-  <Commit>0520a44ac25d7d4a23a75724d1b1098cd4bad4c1</Commit>
+  <Commit>71bb991f1ddcc38dff13a63260a2e0b1b6d20830</Commit>
 </PluginData>
