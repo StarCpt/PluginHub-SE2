@@ -17,13 +17,13 @@
     <Tooltip>Online multiplayer for Space Engineers 2: dedicated servers, hosting and joining over Steam or IP.</Tooltip>
 
     <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
-    <Description>Online multiplayer for Space Engineers 2: host your world, join friends over Steam or IP, or play on dedicated servers. Everyone in a session needs the same plugin version. Joining a server applies its custom rules to your game for that session.
+    <Description>Online multiplayer for Space Engineers 2: host your world, join friends over Steam or IP, or play on dedicated servers. Everyone needs the same plugin version.
 
-        Network use: checks se2.online for updates at start (optional). Listing a hosted session is opt-in and sends your SteamID64, session/world name and player counts to list.se2.online every 30 s. The server browser queries every listed address over Steam. Workshop mods a server needs are downloaded only after you agree (10 GiB cap by default); mods you have are updated to the server's version without asking.
+        Data sent: se2.online/version.php is read at start (update notice only). Listing a session is opt-in: every 30 s list.se2.online gets your SteamID64, names, description, player counts, versions and mods. Joins and the server browser use Steam networking; mod details come from api.steampowered.com and mods download through Steam only after you agree. Optional Community sign-in sends a one-time Steam ticket to se2.online. This build has no Discord code: Link Discord shows a note signed by se2.online. It has no build signer, so servers you host show as unofficial and it sends no server ticket.
 
-        On your PC: on Windows, a low-level keyboard hook runs while you are online or setting a key. A patch removes the crash handler SE2's AI library (VRage.KytheraV2.Native.dll) installs.
+        On your PC: on Windows a keyboard hook runs while online or setting a key; a patch removes the crash handler of SE2's AI library.
 
-        Server owners: without a streaming radius, every player receives the whole world state.
+        Server owners: without a streaming radius every player receives the whole world.
     </Description>
 
     <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
@@ -43,6 +43,6 @@
     <Hidden>false</Hidden>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>f014bc27a3401f2252497be2d947536dd4a5463c</Commit>
+    <Commit>79a9161357a60da398f4f9cca045acdfb12218ee</Commit>
 
 </PluginData>
