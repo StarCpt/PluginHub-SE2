@@ -13,5 +13,5 @@
   <Runtimes>CoreCLR</Runtimes>
   <!-- Pulsar reports Proton for the game under Steam Play on Linux; the plugin is managed code with no OS calls. -->
   <Platforms>Windows;Proton;Linux</Platforms>
-  <Commit>e68916818d2ebccead730d5cdffd74ad701cb180</Commit>
+  <Commit>425febe6c13bd247347f46171fc5ce3e530627e4</Commit>
 </PluginData>
