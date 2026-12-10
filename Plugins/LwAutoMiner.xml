@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>7C1D4E52-9B3A-4F0E-8A61-2D5C9E7B4A18</Id>
+
+    <!-- GitHub repository ID -->
+    <RepoId>lwolf1965/LW-Auto-Miner</RepoId>
+
+    <!-- The commit of the release that PluginHub builds -->
+    <Commit>75a2ac50f4707300d2880b2b3ba8092109406754</Commit>
+
+    <FriendlyName>LW Auto Miner</FriendlyName>
+
+    <Author>LoneWolf2K</Author>
+
+    <Tooltip>Automatic miner ships: fly to ore, drill, come home, dock.</Tooltip>
+
+    <Description>Alpha. Flies a tagged miner ship from your base or mother ship to an ore marker, drills, returns, docks and waits to be unloaded, then flies the next trip. Works in space and on planets, in 14 languages. The miner does not stop for players. Use a test world first.</Description>
+
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+
+    <Hidden>false</Hidden>
+
+</PluginData>
