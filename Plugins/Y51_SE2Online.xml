@@ -17,13 +17,11 @@
     <Tooltip>Online multiplayer for Space Engineers 2: dedicated servers, hosting and joining over Steam or IP.</Tooltip>
 
     <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
-    <Description>Online multiplayer for Space Engineers 2: host your world, join friends over Steam or IP, or play on dedicated servers. Everyone needs the same plugin version.
+    <Description>Online multiplayer for Space Engineers 2: host worlds, join by Steam or IP, or use dedicated servers. Everyone needs the same plugin version.
 
-        Data sent: se2.online/version.php is read at start (update notice only). Listing a session is opt-in: every 30 s list.se2.online gets your SteamID64, names, description, player counts, versions and mods. Joins and the server browser use Steam networking; mod details come from api.steampowered.com and mods download through Steam only after you agree. Optional Community sign-in sends a one-time Steam ticket to se2.online. This build has no Discord code: Link Discord shows a note signed by se2.online. It has no build signer, so servers you host show as unofficial and it sends no server ticket.
+        se2.online/version.php is read at start for the update notice. Opt-in listing sends SteamID64, names, description, player counts, versions and mods to list.se2.online every 30 s. Joins and the browser use Steam networking. Mod details come from api.steampowered.com; Steam downloads mods after you agree. Optional Community sign-in sends a Steam ticket to se2.online. If enabled in the game, client crash reporting sends logs, diagnostics and dumps to analytics.se2.online instead of Keen. This build has no Discord code or build signer; hosted servers show as unofficial.
 
-        On your PC: on Windows a keyboard hook runs while online or setting a key; a patch removes the crash handler of SE2's AI library.
-
-        Server owners: without a streaming radius every player receives the whole world.
+        On Windows a keyboard hook runs while online or setting a key. A patch removes the crash handler of SE2's AI library. Without a streaming radius every player receives the whole world.
     </Description>
 
     <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
@@ -43,6 +41,6 @@
     <Hidden>false</Hidden>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>79a9161357a60da398f4f9cca045acdfb12218ee</Commit>
+    <Commit>8e0cc5eacf2c4e943e0fd2f00365a19737895e9d</Commit>
 
 </PluginData>
