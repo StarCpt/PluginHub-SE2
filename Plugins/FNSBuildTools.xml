@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>B2C340B1-EB44-4F40-8AF3-B48D5122441F</Id>
+  <RepoId>Farvane/FNS-Build-Tools</RepoId>
+  <FriendlyName>[FNS] GRIDWORX - Build Tools</FriendlyName>
+  <Author>Farvane Naval Systems</Author>
+  <Tooltip>Precision construction helpers: symmetry to CoG/CoR, Home Grid, Freeze grid, measuring, naming.</Tooltip>
+  <Description>Construction helpers for SE2: set symmetry planes to the Center of Grid or Center of Room, move a grid to the world origin, freeze a grid so bumps do not move it, measure between blocks, find asymmetry, check thrust balance, and name blocks from templates. Not tied to one game build: a feature whose game hook changed turns itself off and says so. Windows, Proton and Linux.</Description>
+  <SourceDirectories>
+    <Directory>ClientPlugin</Directory>
+  </SourceDirectories>
+  <Runtimes>CoreCLR</Runtimes>
+  <!-- Pulsar reports Proton for the game under Steam Play on Linux; the plugin is managed code with no OS calls. -->
+  <Platforms>Windows;Proton;Linux</Platforms>
+  <Commit>0e43633583847361c86bad90c5b34a1e8ecb47fc</Commit>
+</PluginData>
