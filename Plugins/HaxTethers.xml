@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>b0a7f9f1-2f88-4f29-8acc-35b127140476</Id>
+  <RepoId>haxwagon/SE2-HaxTethers</RepoId>
+  <FriendlyName>HaxTethers</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Run winches, guide lines and secure loads with interchangeable tips.</Tooltip>
+  <Description>Requires the separate HaxTethers block project in your world. Choose a hook, magnet or terrain auger on a powered winch. Press F to pick up the tip. Use the control panel or toolbar to reel in or pay out line.
+
+Windows single-player preview for SE2 4.1.1.97. Lines can apply forces to ships. Test in a copy of your world with a small load first.
+
+Block setup (SE2 Mod SDK required): extract the ZIP below. In PowerShell 7 run ./Build-Mod.ps1 then ./Start-Mod.ps1 -CheckOnly. Pass both printed project arguments to Modern.exe, quoting each separately. Leave the standalone plugin disabled.
+https://github.com/haxwagon/SE2-HaxTethers/archive/4c53afeea09b661a69576d14e4250eb9ad62165a.zip
+
+Guide: https://github.com/haxwagon/SE2-HaxTethers/blob/4c53afeea09b661a69576d14e4250eb9ad62165a/README.md
+Issues: https://github.com/haxwagon/SE2-HaxTethers/issues</Description>
+  <SourceDirectories>
+    <Directory>Pulsar/</Directory>
+    <Directory>Plugin/Game/</Directory>
+    <Directory>Plugin/SE2Core/</Directory>
+    <Directory>native/Hax.Tethers/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>4c53afeea09b661a69576d14e4250eb9ad62165a</Commit>
+</PluginData>
