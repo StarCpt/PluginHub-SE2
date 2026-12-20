@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+    <Id>BA423696-7E24-4E9E-A017-DD59B085CAC2</Id>
+    <RepoId>PalpatineSWU/SE2JetpackDoubleTap</RepoId>
+    <FriendlyName>Jetpack Double Tap</FriendlyName>
+    <Author>Sheev Palpatine</Author>
+    <Tooltip>Double tap Jump to toggle your jetpack.</Tooltip>
+    <Description>Double tap the game's configured Jump action within 350 ms to toggle the jetpack. Both presses still perform the normal jump. Uses the game's regular jetpack state request, so its eligibility checks still apply.</Description>
+    <SourceDirectories>
+        <Directory>ClientPlugin</Directory>
+    </SourceDirectories>
+    <Commit>3665ff8e9833008b33147feda8793728753a99bf</Commit>
+</PluginData>
