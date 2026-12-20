@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>87992bc2-f8cd-4629-becf-3b43efbc043a</Id>
+  <RepoId>haxwagon/SE2-HaxDocking</RepoId>
+  <FriendlyName>HaxDocking</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Operate fixed and telescoping docks with adjustable travel and hatches.</Tooltip>
+  <Description>Requires the separate HaxDocking block project in your world. This plugin adds controls to the fixed and telescoping docks.
+
+Press K at the rim to set travel limits, speed and target extension. With the drive stopped, use F to operate the hatch. Compact docks can pair with a standard connector. Walk-through docks pair with each other.
+
+Windows single-player preview for SE2 4.1.1.97. Test with a copy of your save. Leave clearance for moving parts.
+
+Block setup (SE2 Mod SDK required): extract the ZIP below. In PowerShell 7 run ./Build-Mod.ps1 then ./Start-Mod.ps1 -CheckOnly. Pass both printed project arguments to Modern.exe, quoting each separately. Leave the standalone plugin disabled.
+https://github.com/haxwagon/SE2-HaxDocking/archive/8e32037d83644d8ff5f9f3b746eef0a408c9033a.zip
+
+Guide: https://github.com/haxwagon/SE2-HaxDocking/blob/8e32037d83644d8ff5f9f3b746eef0a408c9033a/README.md
+Issues: https://github.com/haxwagon/SE2-HaxDocking/issues</Description>
+  <SourceDirectories>
+    <Directory>Pulsar/</Directory>
+    <Directory>Plugin/Game/</Directory>
+    <Directory>Plugin/SE2Core/</Directory>
+    <Directory>native/Hax.Collar/</Directory>
+    <Directory>native/Hax.Docking/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>8e32037d83644d8ff5f9f3b746eef0a408c9033a</Commit>
+</PluginData>
