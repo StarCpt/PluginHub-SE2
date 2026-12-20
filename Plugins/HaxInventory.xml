@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>cab6876f-ea11-4bc3-8376-2e1d30b41c06</Id>
+  <RepoId>haxwagon/SE2-HaxInventory</RepoId>
+  <FriendlyName>HaxInventory</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Sort connected cargo and maintain stock targets from a manager block.</Tooltip>
+  <Description>Requires the separate HaxInventory block project in your world. A powered manager automatically sorts connected storage and balances matching bins. Set stock targets and protected loadouts in the block's control panel. Use Services to send surplus to a docked network.
+
+Windows single-player preview for SE2 4.1.1.97. Start with a copy of your save. Enabling the manager can move real inventory and opt-in production can queue work.
+
+Block setup (SE2 Mod SDK required): extract the ZIP below. In PowerShell 7 run ./Build-Mod.ps1 then ./Start-Mod.ps1 -CheckOnly. Pass both printed project arguments to Modern.exe, quoting each separately. Leave the standalone plugin disabled.
+https://github.com/haxwagon/SE2-HaxInventory/archive/d52aa6789f89002dcd4672d671b3210f8f4e2c85.zip
+
+Guide: https://github.com/haxwagon/SE2-HaxInventory/blob/d52aa6789f89002dcd4672d671b3210f8f4e2c85/README.md
+Issues: https://github.com/haxwagon/SE2-HaxInventory/issues</Description>
+  <SourceDirectories>
+    <Directory>Pulsar/</Directory>
+    <Directory>Plugin/Game/</Directory>
+    <Directory>Plugin/SE2Core/</Directory>
+    <Directory>native/HaxInventory.Production/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>d52aa6789f89002dcd4672d671b3210f8f4e2c85</Commit>
+</PluginData>
