@@ -9,9 +9,9 @@
 
 Works with stock blocks. To display the report on a standard text LCD, put [HaxBuild] on an otherwise blank panel and select Start LCD. This replaces the tag with report text that can be saved with the ship. No Workshop download is required.
 
-Windows single-player preview for SE2 4.1.1.97. Figures are estimates for the selected grid. Docked ships and mechanical subgrids are excluded.
+Single-player preview tested on Windows with SE2 4.1.1.97. Linux untested. Figures are estimates for the selected grid. Docked ships and mechanical subgrids are excluded.
 
-Guide: https://github.com/haxwagon/SE2-HaxBuildHelper/blob/72866139f99dcec4cf552b4da9c6e2b7b8ad72e7/README.md
+Guide: https://github.com/haxwagon/SE2-HaxBuildHelper/blob/cc1b35a7bc84a29d1b05f78256ccb8604464cf63/README.md
 Issues: https://github.com/haxwagon/SE2-HaxBuildHelper/issues</Description>
   <SourceDirectories>
     <Directory>Pulsar/</Directory>
@@ -20,5 +20,5 @@ Issues: https://github.com/haxwagon/SE2-HaxBuildHelper/issues</Description>
     <Directory>native/HaxBuildHelper.Core/</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>72866139f99dcec4cf552b4da9c6e2b7b8ad72e7</Commit>
+  <Commit>cc1b35a7bc84a29d1b05f78256ccb8604464cf63</Commit>
 </PluginData>
