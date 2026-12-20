@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>db7c41e0-30b2-4bd2-a2be-4325723a443f</Id>
+  <RepoId>haxwagon/SE2-HaxBuildHelper</RepoId>
+  <FriendlyName>HaxBuildHelper</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Check thrust, lift, cargo margin and turning performance in Ship Info.</Tooltip>
+  <Description>Can your ship still take off with a full hold? Sit in a cockpit on your own grid and open Grid → Ship Info. Compare thrust on all six axes in air and vacuum, then check payload, stopping distance, turn time, ascent estimates and endurance.
+
+Works with stock blocks. To display the report on a standard text LCD, put [HaxBuild] on an otherwise blank panel and select Start LCD. This replaces the tag with report text that can be saved with the ship. The custom Hax Flight Display is optional.
+
+Windows single-player preview for SE2 4.1.1.97. Figures are estimates for the selected grid. Docked ships and mechanical subgrids are excluded.
+
+Guide: https://github.com/haxwagon/SE2-HaxBuildHelper/blob/57198955aa730adef3137112b877150098a32b13/README.md
+Issues: https://github.com/haxwagon/SE2-HaxBuildHelper/issues</Description>
+  <SourceDirectories>
+    <Directory>Pulsar/</Directory>
+    <Directory>Plugin/Game/</Directory>
+    <Directory>Plugin/SE2Core/</Directory>
+    <Directory>native/HaxBuildHelper.Core/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>57198955aa730adef3137112b877150098a32b13</Commit>
+</PluginData>
