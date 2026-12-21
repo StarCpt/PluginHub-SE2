@@ -21,8 +21,8 @@
            Placement="Bin" />
 
     <Asset Name="NativeWrappers"
-           Url="https://github.com/CometWorks/linux-native-wrappers/releases/download/v1.0.77/se2-native-wrappers.tar.gz"
-           Sha256="7cea8e581e3a048c3bdaad1d70bc354ede8fbf6b7390bd3120035f12875776ec"
+           Url="https://github.com/CometWorks/linux-native-wrappers/releases/download/v1.0.83/se2-native-wrappers.tar.gz"
+           Sha256="943cbc1ecc58d22ce4c4c74c4a251c46759c49a413528351e35fc9fed67a7b04"
            Extract="true"
            Placement="Bin" />
 
@@ -30,6 +30,6 @@
     <Platforms>Linux</Platforms>
     <Hidden>true</Hidden>
 
-    <Commit>badf8da9502636d7320c5990d02c83c95c482b4b</Commit>
+    <Commit>aaba7aa2c5c20fa8a8809ddbb6fc0802b5eff602</Commit>
 
 </PluginData>
