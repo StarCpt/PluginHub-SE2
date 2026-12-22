@@ -12,7 +12,7 @@ Single-player preview for SE2 4.1.1.97. Use a copy of your save. Linux gameplay 
 Enable HaxMechanical in Pulsar. Check the Workshop download and enable HaxMechanical under Edit Settings → Mods for the world. Avoid loading a second local copy.
 https://steamcommunity.com/sharedfiles/filedetails/?id=3859905832
 
-Guide: https://github.com/haxwagon/SE2-HaxMechanical/blob/908365821b16244c40b517554546273d1692a812/README.md
+Guide: https://github.com/haxwagon/SE2-HaxMechanical/blob/95f65f6e7ad4288c3e0f15a672f93549a2f9476f/README.md
 Issues: https://github.com/haxwagon/SE2-HaxMechanical/issues</Description>
   <SourceDirectories>
     <Directory>Pulsar/</Directory>
@@ -22,7 +22,7 @@ Issues: https://github.com/haxwagon/SE2-HaxMechanical/issues</Description>
     <Directory>native/Hax.Docking/</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>908365821b16244c40b517554546273d1692a812</Commit>
+  <Commit>95f65f6e7ad4288c3e0f15a672f93549a2f9476f</Commit>
   <DependencyIds>
     <Id>3859905832</Id>
   </DependencyIds>
