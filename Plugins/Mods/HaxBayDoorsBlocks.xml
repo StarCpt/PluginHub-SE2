@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ModPlugin">
+  <Id>3860808877</Id>
+  <FriendlyName>HaxBayDoors Blocks</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Required Workshop blocks for HaxBayDoors.</Tooltip>
+  <Description>Enable HaxBayDoors under Edit Settings → Mods for this world. https://steamcommunity.com/sharedfiles/filedetails/?id=3860808877</Description>
+  <Hidden>true</Hidden>
+</PluginData>

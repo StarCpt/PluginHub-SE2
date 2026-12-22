@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>0c5f86a6-9b23-54cb-a99f-ca73648492dd</Id>
+  <RepoId>haxwagon/SE2-HaxBayDoors</RepoId>
+  <FriendlyName>HaxBayDoors</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Operate cargo doors and powered fabrication bays with welding and grinding controls.</Tooltip>
+  <Description>Use two sizes of cargo doors or fabrication bays. Leave room for the doors and keep the tool volume clear of unintended targets. Grinding removes blocks.
+
+Single-player preview for SE2 4.1.1.97. Use a copy of your save. Linux gameplay is untested.
+
+Enable HaxBayDoors in Pulsar. Check the Workshop download and enable HaxBayDoors under Edit Settings → Mods for the world. Avoid loading a second local copy.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3860808877
+
+Guide: https://github.com/haxwagon/SE2-HaxBayDoors/blob/896abf57c8db303874c3c905dc9cb3829dccbe18/README.md
+Issues: https://github.com/haxwagon/SE2-HaxBayDoors/issues</Description>
+  <SourceDirectories>
+    <Directory>Plugin/</Directory>
+    <Directory>Pulsar/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>896abf57c8db303874c3c905dc9cb3829dccbe18</Commit>
+  <DependencyIds>
+    <Id>3860808877</Id>
+  </DependencyIds>
+</PluginData>
