@@ -12,7 +12,7 @@ Windows single-player preview for SE2 4.1.1.97. Start with a copy of your save. 
 Enable this plugin in Pulsar. Check that Steam downloaded the required blocks, then activate HaxInventory under Edit Settings → Mods for this world. Do not add -plugins: or a second local block project.
 https://steamcommunity.com/sharedfiles/filedetails/?id=3859904996
 
-Guide: https://github.com/haxwagon/SE2-HaxInventory/blob/abf110752530ad8c9532a7e087415662d80a89a6/README.md
+Guide: https://github.com/haxwagon/SE2-HaxInventory/blob/6d6a4515688edd763fe28638db224ccab22124e2/README.md
 Issues: https://github.com/haxwagon/SE2-HaxInventory/issues</Description>
   <SourceDirectories>
     <Directory>Pulsar/</Directory>
@@ -21,7 +21,7 @@ Issues: https://github.com/haxwagon/SE2-HaxInventory/issues</Description>
     <Directory>native/HaxInventory.Production/</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>abf110752530ad8c9532a7e087415662d80a89a6</Commit>
+  <Commit>6d6a4515688edd763fe28638db224ccab22124e2</Commit>
   <DependencyIds>
     <Id>3859904996</Id>
   </DependencyIds>
