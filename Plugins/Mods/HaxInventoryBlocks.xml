@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ModPlugin">
+  <Id>3859904996</Id>
+  <FriendlyName>HaxInventory Blocks</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Required Workshop blocks for HaxInventory.</Tooltip>
+  <Description>Enable HaxInventory under Edit Settings → Mods for this world. https://steamcommunity.com/sharedfiles/filedetails/?id=3859904996</Description>
+  <Hidden>true</Hidden>
+</PluginData>

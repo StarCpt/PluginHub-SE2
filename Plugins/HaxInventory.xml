@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>cab6876f-ea11-4bc3-8376-2e1d30b41c06</Id>
+  <RepoId>haxwagon/SE2-HaxInventory</RepoId>
+  <FriendlyName>HaxInventory</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Sort connected cargo and maintain stock targets from a manager block.</Tooltip>
+  <Description>A powered manager automatically sorts connected storage and balances matching bins. Set stock targets and protected loadouts in the block's control panel. Use Services to send surplus to a docked network.
+
+Windows single-player preview for SE2 4.1.1.97. Start with a copy of your save. Enabling the manager can move real inventory and opt-in production can queue work.
+
+Enable this plugin in Pulsar. Check that Steam downloaded the required blocks, then activate HaxInventory under Edit Settings → Mods for this world. Do not add -plugins: or a second local block project.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3859904996
+
+Guide: https://github.com/haxwagon/SE2-HaxInventory/blob/abf110752530ad8c9532a7e087415662d80a89a6/README.md
+Issues: https://github.com/haxwagon/SE2-HaxInventory/issues</Description>
+  <SourceDirectories>
+    <Directory>Pulsar/</Directory>
+    <Directory>Plugin/Game/</Directory>
+    <Directory>Plugin/SE2Core/</Directory>
+    <Directory>native/HaxInventory.Production/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>abf110752530ad8c9532a7e087415662d80a89a6</Commit>
+  <DependencyIds>
+    <Id>3859904996</Id>
+  </DependencyIds>
+</PluginData>
