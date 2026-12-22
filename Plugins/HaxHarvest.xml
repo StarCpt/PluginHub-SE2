@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>b6d22800-c699-5375-8deb-25c971c9e41a</Id>
+  <RepoId>haxwagon/SE2-HaxHarvest</RepoId>
+  <FriendlyName>HaxHarvest</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Grow and breed crops, cook meals, and manage hunger with connected farm and kitchen blocks.</Tooltip>
+  <Description>Start a fresh world. Supply ice and power, grow crops from cartridges, breed plants and prepare meals. The plugin handles hunger and meal effects. HaxInventory is optional.
+
+Single-player preview for SE2 4.1.1.97. Use a copy of your save. Linux gameplay is untested.
+
+Enable HaxHarvest in Pulsar. Check the Workshop download and enable HaxHarvest under Edit Settings → Mods for the world. Avoid loading a second local copy.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3860809518
+
+Guide: https://github.com/haxwagon/SE2-HaxHarvest/blob/8b05b4c83147a33b83714e925e8c9ad78e0bc31c/README.md
+Issues: https://github.com/haxwagon/SE2-HaxHarvest/issues</Description>
+  <SourceDirectories>
+    <Directory>Plugin/</Directory>
+    <Directory>Pulsar/</Directory>
+    <Directory>botany/runtime/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>8b05b4c83147a33b83714e925e8c9ad78e0bc31c</Commit>
+  <DependencyIds>
+    <Id>3860809518</Id>
+  </DependencyIds>
+</PluginData>
