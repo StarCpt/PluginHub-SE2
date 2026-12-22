@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ModPlugin">
-  <Id>3859905832</Id>
-  <FriendlyName>HaxDocking Blocks</FriendlyName>
-  <Author>haxwagon</Author>
-  <Tooltip>Required Workshop blocks for HaxDocking.</Tooltip>
-  <Description>Enable HaxDocking under Edit Settings → Mods for this world. https://steamcommunity.com/sharedfiles/filedetails/?id=3859905832</Description>
-  <Hidden>true</Hidden>
-</PluginData>
