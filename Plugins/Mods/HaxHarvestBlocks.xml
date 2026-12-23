@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ModPlugin">
+  <Id>3860809518</Id>
+  <FriendlyName>HaxHarvest Blocks</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Required Workshop blocks for HaxHarvest.</Tooltip>
+  <Description>Enable HaxHarvest under Edit Settings → Mods for this world. https://steamcommunity.com/sharedfiles/filedetails/?id=3860809518</Description>
+  <Hidden>true</Hidden>
+</PluginData>
