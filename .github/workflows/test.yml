@@ -8,7 +8,7 @@ on:
   
 jobs:
   xml-check:
-    if: github.repository == 'StarCpt/PluginHub-SE2'
+    if: github.repository == 'CometWorks/PluginHub-SE2'
     runs-on: ubuntu-latest
 
     steps:
