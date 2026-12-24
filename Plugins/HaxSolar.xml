@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>377bff56-30a4-5209-a2c8-73499501999b</Id>
+  <RepoId>haxwagon/SE2-HaxSolar</RepoId>
+  <FriendlyName>HaxSolar</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Deploy folding and radial solar arrays with swept obstruction checks and two-sided light sampling.</Tooltip>
+  <Description>Choose a folding array or a 90°, 180° or 360° fan. Press R to change size. Leave room at the marked opening. Moving panels check for obstructions and generate power when deployed.
+
+Single-player preview for SE2 4.1.1.97. Use a copy of your save. Linux gameplay is untested.
+
+Enable HaxSolar in Pulsar. Check the Workshop download and enable HaxSolar under Edit Settings → Mods for the world. Avoid loading a second local copy.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3860808210
+
+Guide: https://github.com/haxwagon/SE2-HaxSolar/blob/830688164f20037e817bc44ffab2653106017134/README.md
+Issues: https://github.com/haxwagon/SE2-HaxSolar/issues</Description>
+  <SourceDirectories>
+    <Directory>Plugin/</Directory>
+    <Directory>Pulsar/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>830688164f20037e817bc44ffab2653106017134</Commit>
+  <DependencyIds>
+    <Id>3860808210</Id>
+  </DependencyIds>
+</PluginData>
