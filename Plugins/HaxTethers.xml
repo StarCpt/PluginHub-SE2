@@ -12,7 +12,7 @@ Windows single-player preview for SE2 4.1.1.97. Lines can apply forces to ships.
 Enable this plugin in Pulsar. Check that Steam downloaded the required blocks, then activate HaxTethers under Edit Settings → Mods for this world. Do not add -plugins: or a second local block project.
 https://steamcommunity.com/sharedfiles/filedetails/?id=3859922570
 
-Guide: https://github.com/haxwagon/SE2-HaxTethers/blob/8955964336ddaa542ca07339a6a616e3c0e4336d/README.md
+Guide: https://github.com/haxwagon/SE2-HaxTethers/blob/8022d836109dd19a4a99debd9fe0bb2ebca56812/README.md
 Issues: https://github.com/haxwagon/SE2-HaxTethers/issues</Description>
   <Platforms>Windows;Proton</Platforms>
   <SourceDirectories>
@@ -22,7 +22,7 @@ Issues: https://github.com/haxwagon/SE2-HaxTethers/issues</Description>
     <Directory>native/Hax.Tethers/</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>8955964336ddaa542ca07339a6a616e3c0e4336d</Commit>
+  <Commit>8022d836109dd19a4a99debd9fe0bb2ebca56812</Commit>
   <DependencyIds>
     <Id>3859922570</Id>
   </DependencyIds>
