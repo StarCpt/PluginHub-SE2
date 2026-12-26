@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+  <Id>87992bc2-f8cd-4629-becf-3b43efbc043a</Id>
+  <RepoId>haxwagon/SE2-HaxMechanical</RepoId>
+  <FriendlyName>HaxMechanical</FriendlyName>
+  <Author>haxwagon</Author>
+  <Tooltip>Operate docks, telescoping passages and rotating collars with locking transfer gates.</Tooltip>
+  <Description>Control telescoping docks, passages and rotating rooms. Stop travel before opening a hatch. Park and lock the collar before using transfer gates. Pressure sealing is pending game support.
+
+Windows single-player preview for SE2 4.1.1.97. Back up your save. Allow 3 m per walk-through collar. To keep custom keys, copy HaxDocking/keys.json to HaxMechanical/keys.json under your active SE2 profile.
+
+Enable the plugin in Pulsar and the Workshop blocks in world settings. Avoid loading a second local copy.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3859905832
+
+Guide: https://github.com/haxwagon/SE2-HaxMechanical/blob/862e5c97808919c7c2c5e765ebbfd4d07dff4d2e/README.md
+Issues: https://github.com/haxwagon/SE2-HaxMechanical/issues</Description>
+  <Platforms>Windows</Platforms>
+  <SourceDirectories>
+    <Directory>Pulsar/</Directory>
+    <Directory>Plugin/Game/</Directory>
+    <Directory>Plugin/SE2Core/</Directory>
+    <Directory>native/Hax.Collar/</Directory>
+    <Directory>native/Hax.Docking/</Directory>
+  </SourceDirectories>
+  <Hidden>false</Hidden>
+  <Commit>862e5c97808919c7c2c5e765ebbfd4d07dff4d2e</Commit>
+  <DependencyIds>
+    <Id>3859905832</Id>
+  </DependencyIds>
+</PluginData>
