@@ -12,7 +12,7 @@ Windows single-player preview for SE2 4.1.1.97. Back up your save. Allow 3 m per
 Enable the plugin in Pulsar and the Workshop blocks in world settings. Avoid loading a second local copy.
 https://steamcommunity.com/sharedfiles/filedetails/?id=3859905832
 
-Guide: https://github.com/haxwagon/SE2-HaxMechanical/blob/b4e4455a805524b2d6e3536559c115722fbcb341/README.md
+Guide: https://github.com/haxwagon/SE2-HaxMechanical/blob/862e5c97808919c7c2c5e765ebbfd4d07dff4d2e/README.md
 Issues: https://github.com/haxwagon/SE2-HaxMechanical/issues</Description>
   <Platforms>Windows</Platforms>
   <SourceDirectories>
@@ -23,7 +23,7 @@ Issues: https://github.com/haxwagon/SE2-HaxMechanical/issues</Description>
     <Directory>native/Hax.Docking/</Directory>
   </SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>b4e4455a805524b2d6e3536559c115722fbcb341</Commit>
+  <Commit>862e5c97808919c7c2c5e765ebbfd4d07dff4d2e</Commit>
   <DependencyIds>
     <Id>3859905832</Id>
   </DependencyIds>
